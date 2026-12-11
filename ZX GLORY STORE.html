@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ZX GLORY STORE – Free Fire Guild Glory Bots</title>
+<meta name="claude:search" content="Gaming storefront for Free Fire guild glory bots and guild bot services. Visitors browse packages, place an order and continue on WhatsApp; the owner manages packages, orders and content in an admin panel. Dark purple neon esports look.">
+<meta name="description" content="ZX GLORY STORE: Free Fire guild glory bot and guild bot services. Independent service, not affiliated with Garena or Free Fire.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07040f;--card:rgba(255,255,255,.05);--bd:rgba(168,85,247,.28);--tx:#ece8f7;--mu:#a79fc0;--pu:#a855f7;--bl:#38bdf8;--g:linear-gradient(120deg,#a855f7,#38bdf8);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 500px at 15% -5%,#2a0f55 0,transparent 60%),radial-gradient(700px 500px at 100% 30%,#0b2a4a 0,transparent 55%),var(--bg);color:var(--tx);font:18px/1.5 Rajdhani,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.logo,.btn{font-family:Orbitron,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+canvas{position:fixed;inset:0;z-index:0;pointer-events:none}
+main,header,footer{position:relative;z-index:1}
+section{max-width:1120px;margin:auto;padding:64px 18px}
+h2{font-size:clamp(22px,5vw,34px);text-align:center;margin:0 0 8px;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{text-align:center;color:var(--mu);margin:0 0 32px}
+header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(7,4,15,.7);border-bottom:1px solid var(--bd)}
+nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+.logo{font-weight:800;letter-spacing:2px;text-shadow:0 0 14px var(--pu)}
+.links{display:flex;gap:22px}.links a{color:var(--mu)}.links a:hover{color:#fff}
+#burger{display:none;background:none;border:1px solid var(--bd);color:#fff;border-radius:8px;padding:6px 10px;font-size:20px}
+@media(max-width:760px){#burger{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#0d0820;padding:16px 18px;border-bottom:1px solid var(--bd)}.links.open{display:flex}}
+.btn{display:inline-block;border:0;cursor:pointer;color:#fff;font-weight:600;font-size:13px;letter-spacing:1px;padding:14px 26px;border-radius:12px;background:var(--g);background-size:200% 200%;animation:flow 5s infinite;box-shadow:0 0 22px rgba(168,85,247,.55);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 34px rgba(56,189,248,.7)}
+.btn.ghost{background:transparent;border:1px solid var(--pu);box-shadow:none;animation:none}
+.btn.sm{padding:8px 14px;font-size:11px}
+@keyframes flow{50%{background-position:100% 50%}}
+.hero{text-align:center;padding:110px 18px 90px}
+.hero h1{font-size:clamp(30px,8vw,66px);margin:0 0 14px;line-height:1.1;text-shadow:0 0 30px rgba(168,85,247,.6)}
+.hero h1 span{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mu);font-size:clamp(18px,3vw,22px);margin:0 auto 30px;max-width:560px}
+.hero .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:22px;backdrop-filter:blur(12px);transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);border-color:var(--bl);box-shadow:0 10px 36px rgba(168,85,247,.25)}
+.card h3{margin:8px 0;font-size:16px}.card p{margin:0;color:var(--mu)}
+.ic{font-size:30px}
+.price{font-family:Orbitron;font-size:26px;margin:10px 0;color:var(--bl)}
+.card ul{padding:0;list-style:none;margin:12px 0 18px;color:var(--mu)}.card li:before{content:"▸ ";color:var(--pu)}
+.feat{border-color:var(--pu);box-shadow:0 0 30px rgba(168,85,247,.3)}
+.steps{counter-reset:s}.steps .card:before{counter-increment:s;content:"0" counter(s);font-family:Orbitron;font-size:28px;color:var(--pu)}
+details{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}details p{color:var(--mu);margin:10px 0 0}
+.contact{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+footer{text-align:center;color:var(--mu);padding:30px 18px 50px;border-top:1px solid var(--bd);font-size:15px}
+.modal{position:fixed;inset:0;z-index:50;background:rgba(3,1,8,.8);display:none;align-items:center;justify-content:center;padding:16px;overflow:auto}
+.modal.on{display:flex}.box{background:#110a24;border:1px solid var(--pu);border-radius:18px;padding:24px;width:100%;max-width:440px;box-shadow:0 0 50px rgba(168,85,247,.4)}
+input,select,textarea{width:100%;background:#0a0618;border:1px solid var(--bd);border-radius:10px;color:#fff;padding:11px;margin:5px 0 10px;font:inherit}
+label{font-size:14px;color:var(--mu)}
+.note{font-size:14px;color:#f5c26b}
+#admin{display:none}#admin.on{display:block}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top}
+.tbl{overflow-x:auto}
+.stat{display:flex;gap:14px;margin-bottom:18px;flex-wrap:wrap}.stat div{flex:1;min-width:140px;text-align:center}.stat b{display:block;font:800 26px Orbitron;color:var(--bl)}
+.edit{display:grid;gap:6px;margin-bottom:14px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<header><nav><a href="#top" class="logo">ZX GLORY STORE</a><button id="burger" aria-label="Menu">☰</button>
+<div class="links" id="links"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#order">How to Order</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div></nav></header>
+<main id="top">
+<div class="hero"><h1>WELCOME TO <span>ZX GLORY STORE</span></h1><p id="heroSub">Your Ultimate Free Fire Guild Glory Bot Destination.</p>
+<div class="row"><a class="btn" href="#pricing">BUY GLORY BOT</a><a class="btn ghost" href="#pricing">GET GUILD BOT</a></div></div>
+
+<section id="services"><h2>SERVICES</h2><p class="sub">Everything your guild needs to grow.</p><div class="grid">
+<div class="card"><div class="ic">🏆</div><h3>Free Fire Guild Glory Bot</h3><p>Boost your guild glory with a dedicated bot.</p></div>
+<div class="card"><div class="ic">🛡️</div><h3>Guild Management Bot</h3><p>Keep your guild organised and active.</p></div>
+<div class="card"><div class="ic">⚙️</div><h3>Custom Guild Bot</h3><p>Tell us what you need, we tailor it.</p></div>
+<div class="card"><div class="ic">💎</div><h3>Premium Bot Packages</h3><p>Bundled plans with extended validity.</p></div></div></section>
+
+<section id="pricing"><h2>PRICING</h2><p class="sub">Pick a package, then order in under a minute.</p><div class="grid" id="pk"></div></section>
+
+<section><h2>WHY CHOOSE US</h2><p class="sub"></p><div class="grid">
+<div class="card"><div class="ic">⚡</div><h3>Fast Delivery</h3></div><div class="card"><div class="ic">💰</div><h3>Affordable Pricing</h3></div>
+<div class="card"><div class="ic">🎧</div><h3>24/7 Customer Support</h3></div><div class="card"><div class="ic">🧩</div><h3>Easy Setup</h3></div>
+<div class="card"><div class="ic">🔒</div><h3>Secure Payment</h3></div></div></section>
+
+<section id="order"><h2>HOW TO ORDER</h2><p class="sub"></p><div class="grid steps">
+<div class="card"><h3>Select Your Package</h3></div><div class="card"><h3>Contact Admin</h3></div><div class="card"><h3>Complete Payment</h3></div><div class="card"><h3>Receive Your Bot</h3></div></div></section>
+
+<section id="reviews"><h2>CUSTOMER REVIEWS</h2><p class="sub">Real words from our customers.</p><div class="grid" id="rv"></div></section>
+
+<section id="faq"><h2>FAQ</h2><p class="sub"></p>
+<details><summary>How does setup work?</summary><p>After you order, the admin guides you through setup. We never need your Free Fire password or OTP.</p></details>
+<details><summary>How much does it cost?</summary><p>Prices are shown on each package. Contact us for custom bots.</p></details>
+<details><summary>What is the validity?</summary><p>Each package lists its validity. Ask support if you need a custom duration.</p></details>
+<details><summary>How fast is delivery?</summary><p>Delivery time is confirmed by the admin once payment is complete.</p></details>
+<details><summary>How do I get support?</summary><p>Message us on WhatsApp, Telegram or Instagram below.</p></details></section>
+
+<section id="contact"><h2>CONTACT</h2><p class="sub">We reply fast.</p><div class="contact"><a class="btn" id="cWa" href="#contact">WHATSAPP</a><a class="btn" id="cTg" href="#contact">TELEGRAM</a><a class="btn" id="cIg" href="#contact">INSTAGRAM</a></div></section>
+
+<section id="admin"><h2>ADMIN DASHBOARD</h2><p class="sub">Only visible to the page owner and editors.</p>
+<div class="stat"><div class="card"><b id="sO">0</b>Orders</div><div class="card"><b id="sR">₹0</b>Revenue (Paid + Delivered)</div></div>
+<div class="card"><h3>Packages</h3><div id="aP"></div><button class="btn sm" id="addP">+ ADD PACKAGE</button></div><br>
+<div class="card"><h3>Orders</h3><div class="tbl"><table id="aO"></table></div></div><br>
+<div class="card"><h3>Website content</h3><div id="aS"></div><button class="btn sm" id="saveS">SAVE CONTENT</button></div><br>
+<div class="card"><h3>Reviews</h3><div id="aR"></div><input id="rN" placeholder="Customer name"><textarea id="rT" placeholder="Review text (only add real reviews)"></textarea><button class="btn sm" id="addR">ADD REVIEW</button></div></section>
+</main>
+<footer>© ZX GLORY STORE · Independent service, not officially affiliated with, endorsed by or connected to Garena or Free Fire. We never ask for your game password, OTP or login details. <a href="#admin" id="adminLink" style="opacity:.5">Admin</a></footer>
+
+<div class="modal" id="m"><div class="box" id="mb"></div></div>
+
+<script>
+const $=s=>document.querySelector(s),e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let db=null,isAdmin=false,pkgs=[],orders=[],reviews=[],S={wa:'',tg:'',ig:'',pay:'',sub:''};
+const DEF=[['Basic Plan','Starter glory bot setup','Guided setup','Admin support'],['Pro Plan','Everything in Basic','Priority support','Extra guild tools'],['Premium Plan','Everything in Pro','Custom options','Extended support']].map((p,i)=>({id:'d'+i,name:p[0],price:'',validity:'',features:p.slice(1).join('\n'),def:1}));
+$('#burger').onclick=()=>$('#links').classList.toggle('open');
+$('#links').onclick=()=>$('#links').classList.remove('open');
+const rm=()=>$('#m').classList.remove('on');
+$('#m').onclick=x=>{if(x.target.id==='m')rm()};
+function render(){
+ const list=pkgs.length?pkgs:DEF;
+ $('#pk').innerHTML=list.map((p,i)=>`<div class="card ${i==1?'feat':''}"><h3>${e(p.name)}</h3><div class="price">${p.price!==''?'₹'+e(p.price):'Contact for price'}</div><p>${p.validity?'Validity: '+e(p.validity):'Validity: ask admin'}</p><ul>${String(p.features||'').split('\n').filter(Boolean).map(f=>'<li>'+e(f)+'</li>').join('')}</ul><button class="btn" data-i="${i}">BUY NOW</button></div>`).join('');
+ document.querySelectorAll('#pk .btn').forEach(b=>b.onclick=()=>order(list[+b.dataset.i]));
+ $('#rv').innerHTML=reviews.length?reviews.map(r=>`<div class="card"><p>“${e(r.text)}”</p><h3>– ${e(r.name)}</h3></div>`).join(''):'<div class="card"><p>Reviews from real customers will appear here.</p></div>';
+ const ln=(el,u,t)=>{el.href=u||'#contact';el.target=u?'_blank':'';el.rel='noopener'};
+ const wn=String(S.wa).replace(/\D/g,'');
+ ln($('#cWa'),wn&&'https://wa.me/'+wn);ln($('#cTg'),/^https:\/\//.test(S.tg)?S.tg:'');ln($('#cIg'),/^https:\/\//.test(S.ig)?S.ig:'');
+ if(S.sub)$('#heroSub').textContent=S.sub;
+ if(isAdmin)renderAdmin();
+}
+function order(p){
+ $('#mb').innerHTML=`<h3>Order: ${e(p.name)}</h3><label>Your name</label><input id="oN"><label>WhatsApp number</label><input id="oP" inputmode="tel"><label>Guild name (optional)</label><input id="oG"><label>Notes (optional)</label><textarea id="oT"></textarea><p class="note">Never share your Free Fire password, OTP or login details.</p><button class="btn" id="oGo">PLACE ORDER</button> <button class="btn ghost sm" id="oX">CANCEL</button>`;
+ $('#m').classList.add('on');$('#oX').onclick=rm;
+ $('#oGo').onclick=async()=>{
+  const o={id:'ZX'+Date.now().toString(36).toUpperCase(),pkg:p.name,price:p.price===''?0:+p.price||0,name:$('#oN').value.trim(),phone:$('#oP').value.trim(),guild:$('#oG').value.trim(),note:$('#oT').value.trim(),status:'Pending',ts:Date.now()};
+  if(!o.name||!o.phone){alert;return $('#oN').focus()}
+  try{if(db)await db.doc('orders/'+o.id).set(o)}catch(x){}
+  const msg=`Hi ZX GLORY STORE, I want to order.\nOrder ID: ${o.id}\nPackage: ${o.pkg}\nName: ${o.name}\nGuild: ${o.guild||'-'}`;
+  const wn=String(S.wa).replace(/\D/g,'');
+  $('#mb').innerHTML=`<h3>✅ Order received</h3><p>Order ID: <b>${e(o.id)}</b><br>Package: ${e(o.pkg)}</p><p>Next: contact the admin on WhatsApp to confirm and complete payment, then receive your bot.</p>${wn?`<a class="btn" target="_blank" rel="noopener" href="https://wa.me/${wn}?text=${encodeURIComponent(msg)}">CONTINUE ON WHATSAPP</a>`:'<p class="note">WhatsApp number not set yet. Please use the contact section.</p>'} ${/^https:\/\//.test(S.pay)?`<a class="btn ghost" target="_blank" rel="noopener" href="${e(S.pay)}">PAY NOW</a>`:''} <button class="btn ghost sm" id="oX2">CLOSE</button>`;
+  $('#oX2').onclick=rm;
+ };
+}
+function renderAdmin(){
+ const list=pkgs.length?pkgs:[];
+ $('#aP').innerHTML=list.length?list.map(p=>`<div class="edit" data-id="${e(p.id)}"><input class="n" value="${e(p.name)}" placeholder="Name"><input class="p" type="number" value="${e(p.price)}" placeholder="Price (₹)"><input class="v" value="${e(p.validity)}" placeholder="Validity"><textarea class="f" rows="3" placeholder="One feature per line">${e(p.features)}</textarea><div><button class="btn sm sv">SAVE</button> <button class="btn ghost sm dl">DELETE</button></div></div>`).join(''):'<p class="sub">No packages saved yet. Add one or load the starter set.</p><button class="btn ghost sm" id="seed">LOAD STARTER PACKAGES</button> ';
+ document.querySelectorAll('#aP .edit').forEach(d=>{const id=d.dataset.id;
+  d.querySelector('.sv').onclick=()=>db.doc('packages/'+id).set({id,name:d.querySelector('.n').value,price:d.querySelector('.p').value,validity:d.querySelector('.v').value,features:d.querySelector('.f').value});
+  d.querySelector('.dl').onclick=()=>confirm('Delete this package?')&&db.doc('packages/'+id).delete()});
+ const sd=$('#seed');if(sd)sd.onclick=()=>DEF.forEach(p=>{const {def,...q}=p;q.id='p'+Math.random().toString(36).slice(2,8);db.doc('packages/'+q.id).set(q)});
+ $('#sO').textContent=orders.length;
+ $('#sR').textContent='₹'+orders.filter(o=>o.status==='Paid'||o.status==='Delivered').reduce((a,o)=>a+(+o.price||0),0);
+ $('#aO').innerHTML='<tr><th>ID</th><th>Customer</th><th>Package</th><th>Status</th></tr>'+orders.sort((a,b)=>b.ts-a.ts).map(o=>`<tr><td>${e(o.id)}</td><td>${e(o.name)}<br>${e(o.phone)}<br>${e(o.guild)}</td><td>${e(o.pkg)}</td><td><select data-id="${e(o.id)}">${['Pending','Paid','Delivered','Cancelled'].map(s=>`<option ${s===o.status?'selected':''}>${s}</option>`).join('')}</select></td></tr>`).join('');
+ document.querySelectorAll('#aO select').forEach(s=>s.onchange=()=>db.doc('orders/'+s.dataset.id).update({status:s.value}));
+ if(!$('#aS').children.length)$('#aS').innerHTML=[['wa','WhatsApp number (with country code)'],['tg','Telegram link (https://…)'],['ig','Instagram link (https://…)'],['pay','Payment link (UPI / Razorpay link, https://…)'],['sub','Hero subtitle']].map(f=>`<label>${f[1]}</label><input id="s_${f[0]}" value="${e(S[f[0]])}">`).join('');
+ $('#aR').innerHTML=reviews.map(r=>`<p>${e(r.name)}: ${e(r.text)} <button class="btn ghost sm" data-r="${e(r.id)}">DELETE</button></p>`).join('');
+ document.querySelectorAll('#aR [data-r]').forEach(b=>b.onclick=()=>db.doc('reviews/'+b.dataset.r).delete());
+}
+$('#saveS').onclick=()=>{const v={};['wa','tg','ig','pay','sub'].forEach(k=>v[k]=$('#s_'+k).value.trim());db.doc('site/settings').set(v)};
+$('#addP').onclick=()=>{const id='p'+Date.now().toString(36);db.doc('packages/'+id).set({id,name:'New Package',price:'',validity:'',features:''})};
+$('#addR').onclick=()=>{if(!$('#rN').value||!$('#rT').value)return;const id='r'+Date.now().toString(36);db.doc('reviews/'+id).set({id,name:$('#rN').value,text:$('#rT').value});$('#rN').value=$('#rT').value=''};
+function showAdmin(){$('#admin').classList.toggle('on',isAdmin&&location.hash==='#admin')}
+window.addEventListener('hashchange',showAdmin);
+render();
+(async()=>{
+ try{const u=await claude.use('user');isAdmin=!!(u&&await u.canEdit());db=await claude.use('db')}catch(x){}
+ if(!db)return;
+ const sub=(q,fn)=>db.collection(q).onSnapshot(s=>{fn(s.docs.map(d=>d.data()));render()},()=>{});
+ sub('packages',a=>pkgs=a);sub('reviews',a=>reviews=a);
+ db.doc('site/settings').onSnapshot(s=>{if(s.exists){S={...S,...s.data()};render()}},()=>{});
+ if(isAdmin)sub('orders',a=>orders=a);
+ showAdmin();
+})();
+/* particles */
+const c=$('#fx'),x=c.getContext('2d');let W,H,P=[];
+function rs(){W=c.width=innerWidth;H=c.height=innerHeight;P=Array.from({length:Math.min(70,W/14|0)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2+.5,v:Math.random()*.4+.1,h:Math.random()<.5?270:200}))}
+rs();addEventListener('resize',rs);
+(function f(){x.clearRect(0,0,W,H);P.forEach(p=>{p.y-=p.v;if(p.y<0){p.y=H;p.x=Math.random()*W}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`hsla(${p.h},90%,65%,.7)`;x.shadowBlur=12;x.shadowColor=x.fillStyle;x.fill()});requestAnimationFrame(f)})();
+</script>
+</body>
+</html>
